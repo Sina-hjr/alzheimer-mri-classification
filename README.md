@@ -1,6 +1,6 @@
 # Multiclass Alzheimer's MRI Classification
 
-A neural networks course project at Amirkabir University of Technology comparing a convolutional neural network (CNN), VGG16 and VGG19 for four-class classification of brain MRI images. The project explores medical image preprocessing, transfer learning and comparative evaluation using TensorFlow/Keras.
+A neural network course project comparing convolutional neural network (CNN), VGG16 and VGG19, for four-class classification of brain MRI images. The project explores medical image preprocessing, transfer learning and comparative evaluation using TensorFlow/Keras.
 
 This is an educational implementation inspired by [Ajagbe et al. (2021)](https://doi.org/10.19101/IJACR.2021.1152001), not an exact reproduction of the paper or a clinically validated diagnostic tool.
 
