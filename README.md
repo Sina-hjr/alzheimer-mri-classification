@@ -104,6 +104,6 @@ To reproduce the archived plots directly from the original history and evaluatio
 
 - Ajagbe, S. A., Amuda, K. A., Oladipupo, M. A., Afe, O. F., & Okesola, K. I. (2021). *Multi-classification of Alzheimer disease on magnetic resonance images (MRI) using deep convolutional neural network (DCNN) approaches*. International Journal of Advanced Computer Research, 11(53). [DOI](https://doi.org/10.19101/IJACR.2021.1152001).
 - Marco Pinamonti. [Alzheimer MRI 4 Classes Dataset](https://www.kaggle.com/datasets/marcopinamonti/alzheimer-mri-4-classes-dataset).
-- The original notebook acknowledges Federico Agostini's notebooks as inspiration for its evaluation function; the function has been rewritten for Keras probability outputs. The original course report also states that the CNN architecture was adapted from prior work on this dataset. The exact upstream notebook/reuse terms have not been established from the supplied files (see `REPRODUCIBILITY.md`).
+- The original notebook acknowledges Federico Agostini's notebooks as inspiration for its evaluation function; the function has been rewritten for Keras probability outputs.
 
 Educational and research use only. Not intended for medical diagnosis or clinical decision-making.
