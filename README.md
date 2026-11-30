@@ -1,12 +1,12 @@
 # Multiclass Alzheimer's MRI Classification
 
-A neural network course project comparing convolutional neural network (CNN), VGG16 and VGG19, for four-class classification of brain MRI images. The project explores medical image preprocessing, transfer learning and comparative evaluation using TensorFlow/Keras.
+A neural networks course project comparing a convolutional neural network (CNN), VGG16, and VGG19 for four-class classification of brain MRI images. The project explores medical image preprocessing, transfer learning, and comparative model evaluation using TensorFlow/Keras.
 
 This is an educational implementation inspired by [Ajagbe et al. (2021)](https://doi.org/10.19101/IJACR.2021.1152001), not an exact reproduction of the paper or a clinically validated diagnostic tool.
 
 ## Dataset
 
-[Alzheimer MRI 4 Classes Dataset (Kaggle)](https://www.kaggle.com/datasets/marcopinamonti/alzheimer-mri-4-classes-dataset). The original experiment used 6,400 images across four dataset-provided labels:
+The original experiment used the **Alzheimer MRI 4 Classes Dataset**, published by Marco Pinamonti on Kaggle. The original dataset download page is no longer available. The dataset contains 6,400 MRI images across four dataset-provided labels:
 
 | Label | Total | Train | Validation | Test |
 |---|---:|---:|---:|---:|
@@ -16,7 +16,7 @@ This is an educational implementation inspired by [Ajagbe et al. (2021)](https:/
 | ModerateDemented | 64 | 41 | 11 | 12 |
 | **Total** | **6,400** | **4,095** | **1,026** | **1,279** |
 
-Images are split by class at the image level (approximately 64% training, 16% validation and 20% testing). Images are converted to RGB, resized to 176 × 208 pixels (width × height), scaled to [0, 1] and assigned one-hot labels. The dataset itself is not distributed in this repository; download it separately subject to its terms.
+Images are split by class at the image level (approximately 64% training, 16% validation and 20% testing). Images are converted to RGB, resized to 176 × 208 pixels (width × height), scaled to [0, 1] and assigned one-hot labels. The dataset itself is not distributed in this repository. Access to an authorized copy of the original dataset is required to retrain the models.
 
 ## Models and training
 
@@ -76,7 +76,7 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-Place the extracted dataset in the following structure (or update `DATA_DIR` in the training notebook):
+If you have an authorized copy of the dataset, place it in the following structure (or update `DATA_DIR` in the training notebook):
 
 ```text
 data/Alzheimer_MRI_4_classes_dataset/
@@ -103,7 +103,7 @@ To reproduce the archived plots directly from the original history and evaluatio
 ## References and acknowledgments
 
 - Ajagbe, S. A., Amuda, K. A., Oladipupo, M. A., Afe, O. F., & Okesola, K. I. (2021). *Multi-classification of Alzheimer disease on magnetic resonance images (MRI) using deep convolutional neural network (DCNN) approaches*. International Journal of Advanced Computer Research, 11(53). [DOI](https://doi.org/10.19101/IJACR.2021.1152001).
-- Marco Pinamonti. [Alzheimer MRI 4 Classes Dataset](https://www.kaggle.com/datasets/marcopinamonti/alzheimer-mri-4-classes-dataset).
+- Pinamonti, M. *Alzheimer MRI 4 Classes Dataset*. Kaggle.
 - The original notebook acknowledges Federico Agostini's notebooks as inspiration for its evaluation function; the function has been rewritten for Keras probability outputs.
 
 Educational and research use only. Not intended for medical diagnosis or clinical decision-making.
