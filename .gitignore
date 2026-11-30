@@ -1,0 +1,24 @@
+# Local data and generated experiment artifacts
+/data/
+/results/runs/
+*.npy
+*.npz
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.weights
+
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local configuration and operating system files
+.env
+.env.*
+.DS_Store
+Thumbs.db
